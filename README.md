@@ -1,3 +1,5 @@
+
+
 # pihole-hoax-sites-list
 
 List of Italian (and non-Italian) domains on hoax sites for pihole
@@ -16,7 +18,7 @@ https://filippobuletto.github.io/pihole-hoax-sites-list/the-black-list-la-lista-
 
 ## Blocklist Collection: Text-only lists
 
-The following link will expose the current blocklist URL's as URL-only text list:
+The following link will expose the current blocklist URLs as URL-only text list:
 
 ```text
 https://filippobuletto.github.io/pihole-hoax-sites-list/list-of-lists.txt
